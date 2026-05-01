@@ -1,0 +1,306 @@
+# Analisi Stile Visivo — Brand "dois"
+> Analisi grafica di 15 post Instagram. Focus esclusivo su: colori, tipografia, layout, composizione, elementi visivi.
+
+---
+
+## BRAND DNA — Identità visiva globale
+
+### Palette cromatica principale
+| Ruolo | Colore | Hex approssimato |
+|---|---|---|
+| Background primario | Nero puro | `#000000` |
+| Accento dominante | Blu elettrico | `#0033FF` / `#0044FF` |
+| Testo primario | Bianco puro | `#FFFFFF` |
+| Background secondario | Bianco/Grigio chiaro | `#F5F5F5` / `#FFFFFF` |
+| Accento secondario | Blu scuro profondo | `#001AFF` |
+| Glow/effetto luce | Blu neon sfumato | `#3355FF` con opacità |
+
+### Sistema tipografico
+- **Headline**: Sans-serif ultra-bold/black, dimensioni molto grandi (display type), tracking neutro
+- **Body**: Sans-serif regular/medium, leggibile su sfondo scuro
+- **Stile mix**: Alternanza peso extra-bold + regular nella stessa riga per enfasi visiva
+- **Keyword coloring**: parole chiave in blu elettrico su sfondo bianco, o in bianco su sfondo scuro con highlight blu
+
+### Elementi ricorrenti
+- `>>>` frecce stilizzate come CTA visuale passivo
+- Logo brand: icona utente/persone + testo "dois" — posizione fissa angolo in basso a sinistra
+- Mockup device (iPhone, browser, laptop, Instagram frame)
+- Render 3D: oggetti geometrici, architetture, elementi naturali stilizzati
+- Pill/bubble shapes: contenitori di testo a bordi arrotondati
+- Glob/wireframe: icone outline monocromatiche
+
+### Mood generale
+> Tech · Premium · Dark-first · Minimal · Bold · Futuristico · Professionale
+
+---
+
+## ANALISI INDIVIDUALE — 15 Post
+
+---
+
+### Post #01 — Sfondo Bianco / Job Posting
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Bianco puro `#FFFFFF` |
+| **Palette** | Bianco, nero testo, blu `#0033FF` per accenti |
+| **Tipografia** | Bold sans-serif per headline, regular per lista; dimensione gerarchica chiara |
+| **Elementi grafici** | Icona gear/ingranaggio in alto a destra (outline, nero); pulsante CTA rettangolare pieno blu con testo bianco bold; bullet list con trattini |
+| **Layout** | Allineamento sinistra, struttura verticale lineare, molto spazio bianco, margini ampi |
+| **Mood visivo** | Pulito, corporate, accessibile, formale |
+
+---
+
+### Post #02 — Griglia Blu su Nero
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, blu elettrico `#0033FF`, bianco |
+| **Tipografia** | Display sans-serif ultra-bold bianco, gerarchia doppio livello (headline grossa + subheadline media), testo allineato a sinistra/centro |
+| **Elementi grafici** | Griglia 3×3 quadrati pieni blu (stile Windows/app grid) con bordi arrotondati, posizionata al centro-sinistra; il colore blu riempie completamente i quadrati |
+| **Layout** | Composizione bilanciata: griglia sx, testo dx; padding generoso; elemento visivo come ancora dell'occhio |
+| **Mood visivo** | Tech, bold, moderno, diretto |
+
+---
+
+### Post #03 — Mockup iPhone / Star Ratings
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, bianco, blu `#0055FF` per bubble, stelle gold/yellow `#FFD700` |
+| **Tipografia** | Font sistema/UI per contenuto interno mockup; dimensioni piccole-medie (simula schermo reale) |
+| **Elementi grafici** | Mockup iPhone 3D realistico centrato, orientamento verticale; stelle rating (5, 4, 3 stelle) in oro; chat bubble arrotondata in blu con testo bianco; indicatore "typing" (tre puntini) |
+| **Layout** | Mockup centrato, occupa circa 70% dell'altezza del frame; stile flat con leggera profondità/ombra |
+| **Mood visivo** | Social proof, dinamico, reale, conversazionale |
+
+---
+
+### Post #04 — Numero Statistico XL
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Bianco/grigio molto chiaro `#F8F8F8` |
+| **Palette** | Bianco, blu elettrico `#0033FF`, nero per testo secondario |
+| **Tipografia** | Numero principale extra-bold/black in blu, dimensione massima (occupa ~40% del frame); testo body regular sotto |
+| **Elementi grafici** | Icona utente/persona stile outline in blu (semplificata, non realistica); rettangolo arrotondato pieno blu come sfondo per testo secondario (testo bianco su blu) |
+| **Layout** | Centrato verticalmente e orizzontalmente; gerarchia netta: icona → numero XL → etichetta su sfondo colorato |
+| **Mood visivo** | Impact, trustworthy, numerico, forte |
+
+---
+
+### Post #05 — Cavo USB 3D su Nero
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, blu elettrico `#0033FF` per il cavo, bianco per testo principale, blu per parole chiave nel testo |
+| **Tipografia** | Bold/ultra-bold sans-serif bianco; parola chiave ("conteúdo") in blu stesso peso; corpo testo regular bianco small |
+| **Elementi grafici** | Cavo USB/connettore 3D render in blu brillante con curvatura organica; effetto lucido/glossy sull'oggetto; connettore metallico alla fine |
+| **Layout** | Cavo entra dall'alto e curva verso il basso-sinistra, creando un arco; testo posizionato a destra/centro; composizione diagonale fluida |
+| **Mood visivo** | Connessione, dinamismo, tecnologico, fluido |
+
+---
+
+### Post #06 — Word Bubbles / Pill Shapes
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, blu `#0033FF` per bubble riempite, bianco per bubble outline e testo |
+| **Tipografia** | Sans-serif medium/bold, testo dentro le bubble centrato, dimensioni uniformi medie |
+| **Elementi grafici** | Pill shapes (rettangoli a bordi completamente arrotondati): alcune piene in blu (testo bianco), altre solo outline bianco (testo bianco); icona lente di ingrandimento/search a destra dell'ultima bubble |
+| **Layout** | Distribuzione organica non lineare delle bubble, simulano flusso di pensiero o ricerca; no griglia rigida; padding interno buono nelle bubble |
+| **Mood visivo** | Interattivo, conversazionale, interrogativo, fresco |
+
+---
+
+### Post #07 — Browser Wireframe + Globe
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, blu `#0033FF`, bianco, grigio scuro per wireframe |
+| **Tipografia** | Bold/semi-bold sans-serif bianco per headline; italic o colore diverso per parola enfatizzata; body regular piccolo bianco |
+| **Elementi grafici** | Wireframe/outline di finestra browser (barre in alto con tre punti circolari stile macOS); icona globo/earth in blu stilizzata al centro del browser; frecce `>>>` come CTA |
+| **Layout** | Browser wireframe occupa il lato sinistro/centro, testo a destra; allineamento verticale centrato |
+| **Mood visivo** | Web-first, interrogativo, professionale, dark |
+
+---
+
+### Post #08 — Mani 3D + Oggetti Geometrici
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Grigio neutro/nebbia `#D0D0D0` — **unico post con sfondo grigio** |
+| **Palette** | Grigio medio, nero per le mani, blu `#0044FF` per oggetti, oro/bronze `#C8A050` per stella |
+| **Tipografia** | Bold black sans-serif, colore nero, dimensione headline grande; carattere fortemente condensato verticalmente |
+| **Elementi grafici** | Due mani nere/dark (3D render) che manipolano oggetti: stella a 6 punte (metallica/oro), sfera lucida blu, forme geometriche astratte in blu; alto realismo 3D con riflessi e ombre; materiali: matte skin + glossy objects |
+| **Layout** | Scena 3D centrata, composizione triangolare (mani ai lati, oggetti al centro); testo sovrapposto in alto |
+| **Mood visivo** | Premium, concettuale, artigianale, misterioso, editoriale |
+
+---
+
+### Post #09 — Headline XL Gradiente Blu
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero `#000000` con effetto glow/bloom blu diffuso al centro |
+| **Palette** | Nero, bianco, blu `#0033FF` con gradiente/sfumatura luminosa |
+| **Tipografia** | Ultra-bold condensed sans-serif per headline, dimensione massima; parte del testo in bianco, parte in blu o gradiente bianco→blu; body text regular piccolo bianco |
+| **Elementi grafici** | Asterisco/snowflake icon stilizzata in blu a sinistra del body text; effetto luce diffusa (bloom) blu alle spalle del testo headline, crea profondità |
+| **Layout** | Headline prende ~60% del frame verticale; body text e icona sotto; composizione centrata verticalmente |
+| **Mood visivo** | Statement, bold, energico, impatto visivo massimo |
+
+---
+
+### Post #10 — Mockup Frame Instagram UI
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Bianco `#FFFFFF` (simula l'interfaccia Instagram) |
+| **Palette** | Bianco UI, grigio `#AAAAAA` per elementi chrome, nero per testo UI, blu/scuro per il post interno |
+| **Tipografia** | Font sistema (simula iOS/Android UI): regular per UI chrome, bold per nome account |
+| **Elementi grafici** | Frame completo dell'interfaccia Instagram: avatar circolare, nome utente, tre puntini, foto post (contenuto scuro/blu all'interno), icone azioni (cuore, commento, condividi, segnalibro) in outline |
+| **Layout** | Frame Instagram centrato, full-bleed o con piccoli margini; il post "interno" diventa il visual principale incorniciato dall'UI |
+| **Mood visivo** | Meta, self-referenziale, familiare, social-native |
+
+---
+
+### Post #11 — Mockup iPhone / Notifica Messaggio
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, bianco, blu `#0033FF` per gradiente/elementi UI del telefono |
+| **Tipografia** | Font sistema per notifica interna; sans-serif regular/medium per il testo della notifica |
+| **Elementi grafici** | iPhone 3D mockup centrato verticalmente; notifica di messaggio visibile nello schermo con icona app (blu), header "MENSAGEM", timestamp "agora", testo notifica; cornice del telefono con riflessi sottili |
+| **Layout** | iPhone occupa la quasi totalità del frame, centrato; schermata del telefono leggibile; sfondo dietro il telefono puro nero |
+| **Mood visivo** | Diretto, immediato, personale, mobile-first |
+
+---
+
+### Post #12 — Nuvole 3D + Emoji
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Bianco/grigio chiarissimo `#F0F0F0` |
+| **Palette** | Bianco, grigio chiaro, blu `#0033FF` per parola chiave, giallo/arancio per emoji |
+| **Tipografia** | Ultra-bold black caps per headline principale; una singola parola in blu; body text regular nero piccolo |
+| **Elementi grafici** | Nuvole 3D "puffy" stile cartoon/plastiche (render gonfiato, superficie smooth bianco-grigio); emoji faccina sorridente gialla integrata tra le nuvole; frecce `>>>` blu come CTA |
+| **Layout** | Nuvole in alto occupano la metà superiore; testo nella metà inferiore; composizione verticalmente bilanciata |
+| **Mood visivo** | Playful, leggero, ottimista, contrasto tra leggerezza visiva e contenuto serio |
+
+---
+
+### Post #13 — Checkmark + Underline Keyword
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Bianco puro `#FFFFFF` |
+| **Palette** | Bianco, nero testo, blu `#0033FF` per underline e icona |
+| **Tipografia** | Bold/black sans-serif per headline; la parola chiave ha underline in blu (effetto link/hyperlink stilistico); corpo regular piccolo nero |
+| **Elementi grafici** | Checkmark/spunta grassetto in blu a destra, di grandi dimensioni (~1/4 del frame); stile outline spessa o filled |
+| **Layout** | Testo allineato a sinistra, checkmark a destra in basso; composizione semplice, molto respiro bianco |
+| **Mood visivo** | Minimalista, fiducioso, confermativo, pulito |
+
+---
+
+### Post #14 — Device Mockup / Laptop+Tablet+Phone
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, bianco/grigio chiaro per i device, bianco per testo |
+| **Tipografia** | Ultra-bold caps sans-serif bianco, dimensione headline molto grande; nessun body text visibile |
+| **Elementi grafici** | Tris di device in stile outline/wireframe o render piatto: laptop aperto (schermo con contenuto), tablet, smartphone — raggruppati in composizione sovrapposta/isometrica; gli schermi mostrano interfacce semplificate |
+| **Layout** | Device occupano la metà/parte inferiore del frame; testo in alto centrato o allineato a sinistra; composizione bilanciata verticalmente |
+| **Mood visivo** | Multi-device, digital, impattante, urgente |
+
+---
+
+### Post #15 — Scala 3D + Arco Architettonico
+
+| Campo | Dettaglio |
+|---|---|
+| **Background** | Nero puro `#000000` |
+| **Palette** | Nero, blu elettrico brillante `#0033FF` per tutta la struttura 3D, bianco per testo, glow blu intorno all'arco |
+| **Tipografia** | Sans-serif regular/medium bianco, dimensione piccola-media; carattere puntato finale nel testo |
+| **Elementi grafici** | Struttura 3D architettonica: scalini che salgono verso un arco/portale circolare — tutto in blu luminoso con effetto glow/emission; materiale emissivo (il blu "splende"); prospettiva frontale con leggero rialzo; riflesso o ombra sul pavimento |
+| **Layout** | Struttura 3D occupa il centro-basso del frame; testo in alto a sinistra o centrato; il glow dell'arco crea profondità verso il fondo |
+| **Mood visivo** | Aspirazionale, profondo, visionario, cinematografico |
+
+---
+
+## PATTERN STILISTICI TRASVERSALI
+
+### Distribuzione sfondi
+| Tipo sfondo | N° post | % |
+|---|---|---|
+| Nero puro | 11 | 73% |
+| Bianco / grigio chiaro | 4 | 27% |
+
+### Uso elementi 3D
+| Tipo elemento 3D | Post |
+|---|---|
+| Mockup iPhone | #03, #11 |
+| Oggetti geometrici | #08 |
+| Cavo/connettore | #05 |
+| Nuvole cartoon | #12 |
+| Scala + arco | #15 |
+| Device multipli | #14 |
+| Frame UI simulata | #10 |
+
+### Icone e simboli ricorrenti
+- `>>>` frecce CTA: post #05, #07, #12, #13
+- Icone outline (globe, checkmark, gear, search): post #01, #07, #06, #13
+- Asterisco/star icon: post #09
+- Icona utente/persona: post #04
+
+### Tecniche tipografiche
+| Tecnica | Post |
+|---|---|
+| Parola chiave colorata in blu | #05, #09, #12, #13 |
+| Pill/bubble come contenitori | #06 |
+| Numero XL come visual anchor | #04 |
+| Caps ultra-bold full-frame | #09, #14 |
+| Underline keyword stile link | #13 |
+
+---
+
+## GUIDA PRATICA — Replicare lo stile "dois"
+
+### Palette da usare
+```
+Background: #000000
+Accent Blue: #0033FF
+Text Primary: #FFFFFF
+Background Light: #F5F5F5
+Glow Blue: rgba(0, 51, 255, 0.4)
+Gold (accento occasionale): #C8A050
+```
+
+### Font stack consigliato
+- **Primario**: Inter Black / Inter ExtraBold (gratuito, Google Fonts)
+- **Alternativa**: Montserrat ExtraBold / Black
+- **Body**: Inter Regular o Medium
+
+### Template compositivo base (dark version)
+1. Sfondo: `#000000` full-bleed
+2. Elemento visivo principale: render 3D o mockup device, centrato o in basso
+3. Headline: ultra-bold white, 60-80px equivalente, nella metà superiore
+4. Keyword accent: stessa parola in `#0033FF`
+5. Logo brand: angolo basso-sinistra, piccolo
+6. CTA visuale: `>>>` o freccia blu
+
+### Template compositivo base (light version)
+1. Sfondo: `#FFFFFF` o `#F5F5F5`
+2. Headline: ultra-bold nero, parola chiave in `#0033FF` con underline
+3. Icona/simbolo: outline blu, grande, a destra
+4. Body: regular nero, piccolo, in basso a sinistra
+5. Logo brand: angolo basso-sinistra
+
+---
+
+*Analisi basata su 15 post Instagram del brand "dois" — solo elementi visivi e grafici.*
